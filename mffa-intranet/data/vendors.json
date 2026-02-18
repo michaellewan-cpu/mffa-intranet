@@ -1,0 +1,48 @@
+[
+  {
+    "name": "Trolley",
+    "category": "Payments & Finance",
+    "description": "Global payments platform for music industry royalty distributions and payouts.",
+    "website": "https://www.trolley.com",
+    "contacts": [
+      { "name": "Conor Cox", "email": "conor@trolley.com", "phone": "" },
+      { "name": "Vincent Guerin", "email": "vincent@trolley.com", "phone": "" }
+    ]
+  },
+  {
+    "name": "ACRCloud",
+    "category": "Content Recognition",
+    "description": "Audio fingerprinting and music recognition technology for detecting unauthorized use across platforms.",
+    "website": "https://www.acrcloud.com",
+    "contacts": [
+      { "name": "Tony Li", "email": "tony@acrcloud.com", "phone": "" }
+    ]
+  },
+  {
+    "name": "Audible Magic",
+    "category": "Content Recognition",
+    "description": "Content recognition and rights management solutions for identifying and managing music across digital services.",
+    "website": "https://www.audiblemagic.com",
+    "contacts": [
+      { "name": "Andrew Dewitt", "email": "a_dewitt@audiblemagic.com", "phone": "" }
+    ]
+  },
+  {
+    "name": "Vobile (Pex)",
+    "category": "Content Recognition",
+    "description": "Rights management and content protection platform combining Vobile and Pex capabilities for music rights holders.",
+    "website": "https://www.pex.com",
+    "contacts": [
+      { "name": "Amadea Choplin", "email": "amadea.choplin@pex.vobileinc.com", "phone": "" }
+    ]
+  },
+  {
+    "name": "Cleared / That Pitch",
+    "category": "Licensing & Legal",
+    "description": "Music licensing and sync clearance services specializing in streamlined rights management for placements.",
+    "website": "",
+    "contacts": [
+      { "name": "Mark Eckert", "email": "mark@thatninetieskid.com", "phone": "" }
+    ]
+  }
+]

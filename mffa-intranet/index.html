@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MFFA Member Intranet</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="assets/logo-mark.png">
+</head>
+<body>
+
+  <!-- ===== SIDEBAR ===== -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar__brand">
+      <img src="assets/logo-white.png" alt="Music Fights Fraud Alliance" class="sidebar__logo">
+      <span class="sidebar__tagline">Member Intranet</span>
+    </div>
+
+    <nav class="sidebar__nav" aria-label="Main navigation">
+      <span class="nav-section-label">Navigation</span>
+      <a href="index.html" class="nav-link">
+        <span class="nav-icon">⌂</span> Home
+      </a>
+      <a href="members.html" class="nav-link">
+        <span class="nav-icon">👥</span> Member Directory
+      </a>
+      <a href="vendors.html" class="nav-link">
+        <span class="nav-icon">🤝</span> Vendor Directory
+      </a>
+      <span class="nav-section-label">Resources</span>
+      <a href="brand.html" class="nav-link">
+        <span class="nav-icon">🎨</span> Brand Assets
+      </a>
+      <a href="governance.html" class="nav-link">
+        <span class="nav-icon">📋</span> Governance
+      </a>
+      <a href="taskforces.html" class="nav-link">
+        <span class="nav-icon">⚡</span> Task Forces
+      </a>
+      <a href="resources.html" class="nav-link">
+        <span class="nav-icon">📚</span> Shared Resources
+      </a>
+    </nav>
+
+    <div class="sidebar__footer">
+      Music Fights Fraud Alliance<br>
+      © <span id="sidebar-year"></span> MFFA. All rights reserved.
+    </div>
+  </aside>
+
+  <!-- ===== TOPBAR (mobile) ===== -->
+  <header class="topbar">
+    <button class="topbar__hamburger" id="menu-toggle" aria-label="Open navigation menu">
+      <span></span><span></span><span></span>
+    </button>
+    <img src="assets/logo-white.png" alt="MFFA" class="topbar__logo">
+    <span class="topbar__title">Member Intranet</span>
+  </header>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main class="main-content">
+
+    <!-- Hero -->
+    <section class="hero">
+      <img src="assets/logo-white.png" alt="Music Fights Fraud Alliance" class="hero__logo">
+      <h1 class="hero__title">Music Fights Fraud Alliance</h1>
+      <p class="hero__tagline">Fighting Fraud. <em>Protecting Music.</em> Empowering Members.</p>
+      <div class="hero__actions">
+        <a href="members.html" class="btn btn--primary">Member Directory</a>
+        <a href="resources.html" class="btn btn--outline-white">Shared Resources</a>
+      </div>
+    </section>
+
+    <!-- Stats Strip -->
+    <div class="stats-strip">
+      <div class="stat-card">
+        <span class="stat-card__value" id="stat-members">—</span>
+        <span class="stat-card__label">Members</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-card__value" id="stat-vendors">—</span>
+        <span class="stat-card__label">Vendor Partners</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-card__value" id="stat-taskforces">—</span>
+        <span class="stat-card__label">Task Forces</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-card__value" id="stat-committees">—</span>
+        <span class="stat-card__label">Committees</span>
+      </div>
+    </div>
+
+    <!-- Quick Links -->
+    <h2 class="section-heading" style="margin-bottom: 1rem;">Quick Access</h2>
+    <div class="quick-links" style="margin-bottom: 2rem;">
+      <a href="members.html" class="quick-link-card">
+        <span class="quick-link-card__icon">👥</span>
+        <span class="quick-link-card__label">Member Directory</span>
+      </a>
+      <a href="vendors.html" class="quick-link-card">
+        <span class="quick-link-card__icon">🤝</span>
+        <span class="quick-link-card__label">Vendor Directory</span>
+      </a>
+      <a href="brand.html" class="quick-link-card">
+        <span class="quick-link-card__icon">🎨</span>
+        <span class="quick-link-card__label">Brand Assets</span>
+      </a>
+      <a href="governance.html" class="quick-link-card">
+        <span class="quick-link-card__icon">📋</span>
+        <span class="quick-link-card__label">Governance Docs</span>
+      </a>
+      <a href="taskforces.html" class="quick-link-card">
+        <span class="quick-link-card__icon">⚡</span>
+        <span class="quick-link-card__label">Task Forces</span>
+      </a>
+      <a href="resources.html" class="quick-link-card">
+        <span class="quick-link-card__icon">📚</span>
+        <span class="quick-link-card__label">Shared Resources</span>
+      </a>
+    </div>
+
+    <!-- Announcements -->
+    <h2 class="section-heading" style="margin-bottom: 1rem;">Announcements</h2>
+    <div class="announcements-list">
+      <article class="card announcement-card">
+        <div class="announcement-card__meta">
+          <span class="badge badge--member">Welcome</span>
+          <time datetime="2026-01-01">January 2026</time>
+        </div>
+        <h3>Welcome to the MFFA Member Intranet</h3>
+        <p>This intranet is your centralized hub for member information, resources, governance documents, and more. Use the navigation to explore all sections. Contact <a href="mailto:michael.lewan@musicfightsfraud.com" style="color: var(--color-primary-light);">michael.lewan@musicfightsfraud.com</a> with questions.</p>
+      </article>
+    </div>
+
+  </main>
+
+  <script src="js/main.js"></script>
+  <script>
+    // Auto-populate stats from JSON data
+    Promise.all([
+      fetchJSON('data/members.json'),
+      fetchJSON('data/vendors.json'),
+      fetchJSON('data/taskforces.json')
+    ]).then(([members, vendors, groups]) => {
+      document.getElementById('stat-members').textContent    = members.length;
+      document.getElementById('stat-vendors').textContent    = vendors.length;
+      document.getElementById('stat-taskforces').textContent = groups.filter(g => g.type === 'task-force').length;
+      document.getElementById('stat-committees').textContent = groups.filter(g => g.type === 'committee').length;
+    }).catch(() => {
+      ['stat-members','stat-vendors','stat-taskforces','stat-committees'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.textContent = '—';
+      });
+    });
+  </script>
+</body>
+</html>

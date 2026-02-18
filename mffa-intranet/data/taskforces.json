@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Streaming Fraud Task Force",
+    "type": "task-force",
+    "description": "Investigates and coordinates responses to artificial streaming inflation, bot-driven play manipulation, and playlist payola schemes that divert royalties from legitimate rights holders.",
+    "chair": "TBD",
+    "focusAreas": ["Streaming manipulation", "Bot detection", "Royalty integrity", "DSP auditing"],
+    "members": []
+  },
+  {
+    "name": "Distributor Fraud Task Force",
+    "type": "task-force",
+    "description": "Addresses fraudulent use of distribution platforms to upload infringing content, manipulate metadata, and exploit royalty systems through bad actors using legitimate distributor channels.",
+    "chair": "TBD",
+    "focusAreas": ["Distributor abuse", "Metadata fraud", "Content ID manipulation", "Bad actor identification"],
+    "members": []
+  },
+  {
+    "name": "Legal & Policy Committee",
+    "type": "committee",
+    "description": "Reviews legislative and regulatory developments affecting music fraud, coordinates industry positions, and develops model policies and legal frameworks for member use.",
+    "chair": "TBD",
+    "focusAreas": ["Legislation tracking", "Regulatory affairs", "Industry policy", "Legal templates"],
+    "members": []
+  },
+  {
+    "name": "Technology & Standards Committee",
+    "type": "committee",
+    "description": "Evaluates technical solutions for fraud detection, sets data sharing standards among members, and coordinates with content recognition and fingerprinting vendors.",
+    "chair": "TBD",
+    "focusAreas": ["Content recognition", "Data standards", "Fingerprinting", "API interoperability"],
+    "members": []
+  },
+  {
+    "name": "Education & Awareness Committee",
+    "type": "committee",
+    "description": "Develops training materials, member briefings, and public-facing communications to raise awareness of music fraud issues across the industry.",
+    "chair": "TBD",
+    "focusAreas": ["Member training", "Industry outreach", "Best practices", "Public communications"],
+    "members": []
+  }
+]

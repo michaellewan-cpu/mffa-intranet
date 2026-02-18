@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brand Assets — MFFA Intranet</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="assets/logo-mark.png">
+  <style>
+    .usage-list { display: flex; flex-direction: column; gap: 0.5rem; margin-bottom: 1.5rem; }
+    .usage-item { display: flex; align-items: flex-start; gap: 0.6rem; font-size: 0.875rem; line-height: 1.5; }
+    .usage-item--do   { color: #166534; }
+    .usage-item--dont { color: #991b1b; }
+    .usage-item__icon { flex-shrink: 0; font-size: 1rem; margin-top: 0.05rem; }
+    .guidelines-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
+    @media (max-width: 640px) { .guidelines-grid { grid-template-columns: 1fr; } }
+    .guidelines-col h3 { font-size: 0.85rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 0.75rem; }
+    .guidelines-col--do h3   { color: #166534; }
+    .guidelines-col--dont h3 { color: #991b1b; }
+    .type-sample { font-size: 1.4rem; font-weight: 800; color: var(--color-primary); margin-bottom: 0.25rem; }
+    .type-detail { font-size: 0.82rem; color: var(--color-text-muted); }
+  </style>
+</head>
+<body>
+
+  <!-- ===== SIDEBAR ===== -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar__brand">
+      <img src="assets/logo-white.png" alt="Music Fights Fraud Alliance" class="sidebar__logo">
+      <span class="sidebar__tagline">Member Intranet</span>
+    </div>
+    <nav class="sidebar__nav" aria-label="Main navigation">
+      <span class="nav-section-label">Navigation</span>
+      <a href="index.html" class="nav-link"><span class="nav-icon">⌂</span> Home</a>
+      <a href="members.html" class="nav-link"><span class="nav-icon">👥</span> Member Directory</a>
+      <a href="vendors.html" class="nav-link"><span class="nav-icon">🤝</span> Vendor Directory</a>
+      <span class="nav-section-label">Resources</span>
+      <a href="brand.html" class="nav-link"><span class="nav-icon">🎨</span> Brand Assets</a>
+      <a href="governance.html" class="nav-link"><span class="nav-icon">📋</span> Governance</a>
+      <a href="taskforces.html" class="nav-link"><span class="nav-icon">⚡</span> Task Forces</a>
+      <a href="resources.html" class="nav-link"><span class="nav-icon">📚</span> Shared Resources</a>
+    </nav>
+    <div class="sidebar__footer">
+      Music Fights Fraud Alliance<br>
+      © <span id="sidebar-year"></span> MFFA. All rights reserved.
+    </div>
+  </aside>
+
+  <!-- ===== TOPBAR (mobile) ===== -->
+  <header class="topbar">
+    <button class="topbar__hamburger" id="menu-toggle" aria-label="Open navigation menu">
+      <span></span><span></span><span></span>
+    </button>
+    <img src="assets/logo-white.png" alt="MFFA" class="topbar__logo">
+    <span class="topbar__title">Brand Assets</span>
+  </header>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main class="main-content">
+
+    <div class="page-header">
+      <div class="page-header__accent"></div>
+      <h1>Brand Assets</h1>
+      <p>Official MFFA logos, color palette, and usage guidelines for members and partners.</p>
+    </div>
+
+    <!-- Logos -->
+    <h2 class="section-heading" style="margin-bottom: 1rem;">Logo Variants</h2>
+    <div class="logo-grid" style="margin-bottom: 2.5rem;">
+
+      <div class="card logo-card">
+        <div class="logo-card__preview" style="background: #f0f2f7;">
+          <img src="assets/logo.png" alt="MFFA Full Color Logo" style="max-height: 80px; width: auto;">
+        </div>
+        <span class="logo-card__name">Full Color (Dark Background)</span>
+        <a href="assets/logo.png" download class="btn btn--outline btn--sm">Download PNG</a>
+      </div>
+
+      <div class="card logo-card logo-card--dark">
+        <div class="logo-card__preview" style="background: var(--color-primary-mid);">
+          <img src="assets/logo-white.png" alt="MFFA White Logo" style="max-height: 80px; width: auto;">
+        </div>
+        <span class="logo-card__name" style="color: rgba(255,255,255,0.7);">White / Reversed</span>
+        <a href="assets/logo-white.png" download class="btn btn--outline-white btn--sm">Download PNG</a>
+      </div>
+
+      <div class="card logo-card">
+        <div class="logo-card__preview" style="background: #f0f2f7;">
+          <img src="assets/logo-mark.png" alt="MFFA Logo Mark" style="max-height: 80px; width: auto;">
+        </div>
+        <span class="logo-card__name">Shield Mark Only</span>
+        <a href="assets/logo-mark.png" download class="btn btn--outline btn--sm">Download PNG</a>
+      </div>
+
+    </div>
+
+    <!-- Color Palette -->
+    <h2 class="section-heading" style="margin-bottom: 1rem;">Color Palette</h2>
+    <div class="color-palette" style="margin-bottom: 2.5rem;">
+      <div class="swatch">
+        <div class="swatch__color" style="background: #0d1b3e;"></div>
+        <div class="swatch__info">
+          <span class="swatch__name">Navy Primary</span>
+          <span class="swatch__hex">#0d1b3e</span>
+        </div>
+      </div>
+      <div class="swatch">
+        <div class="swatch__color" style="background: #1a2f5e;"></div>
+        <div class="swatch__info">
+          <span class="swatch__name">Navy Mid</span>
+          <span class="swatch__hex">#1a2f5e</span>
+        </div>
+      </div>
+      <div class="swatch">
+        <div class="swatch__color" style="background: #2d4a8a;"></div>
+        <div class="swatch__info">
+          <span class="swatch__name">Navy Light</span>
+          <span class="swatch__hex">#2d4a8a</span>
+        </div>
+      </div>
+      <div class="swatch">
+        <div class="swatch__color" style="background: #c9a84c;"></div>
+        <div class="swatch__info">
+          <span class="swatch__name">Gold Accent</span>
+          <span class="swatch__hex">#c9a84c</span>
+        </div>
+      </div>
+      <div class="swatch">
+        <div class="swatch__color" style="background: #f5e9c8;"></div>
+        <div class="swatch__info">
+          <span class="swatch__name">Gold Light</span>
+          <span class="swatch__hex">#f5e9c8</span>
+        </div>
+      </div>
+      <div class="swatch">
+        <div class="swatch__color" style="background: #ffffff; border: 1px solid #e2e8f0;"></div>
+        <div class="swatch__info">
+          <span class="swatch__name">White</span>
+          <span class="swatch__hex">#ffffff</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Typography -->
+    <h2 class="section-heading" style="margin-bottom: 1rem;">Typography</h2>
+    <div class="card" style="padding: 2rem; margin-bottom: 2.5rem;">
+      <div class="type-sample">Music Fights Fraud Alliance</div>
+      <p class="type-detail" style="margin-bottom: 1.5rem;">System Font Stack — -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica Neue, Arial</p>
+
+      <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 1rem;">
+        <div>
+          <div style="font-size: 1.75rem; font-weight: 800; color: var(--color-primary);">Aa</div>
+          <span class="type-detail">Extra Bold 800<br>Headings</span>
+        </div>
+        <div>
+          <div style="font-size: 1.35rem; font-weight: 700; color: var(--color-primary);">Aa</div>
+          <span class="type-detail">Bold 700<br>Subheadings</span>
+        </div>
+        <div>
+          <div style="font-size: 1rem; font-weight: 500; color: var(--color-text);">Aa</div>
+          <span class="type-detail">Medium 500<br>Navigation, UI</span>
+        </div>
+        <div>
+          <div style="font-size: 1rem; font-weight: 400; color: var(--color-text-muted);">Aa</div>
+          <span class="type-detail">Regular 400<br>Body text</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Usage Guidelines -->
+    <h2 class="section-heading" style="margin-bottom: 1rem;">Logo Usage Guidelines</h2>
+    <div class="card" style="padding: 2rem;">
+      <div class="guidelines-grid">
+        <div class="guidelines-col guidelines-col--do">
+          <h3>✅ Do</h3>
+          <ul class="usage-list">
+            <li class="usage-item usage-item--do"><span class="usage-item__icon">✓</span> Use the full color logo on dark navy or black backgrounds</li>
+            <li class="usage-item usage-item--do"><span class="usage-item__icon">✓</span> Use the white reversed logo on dark backgrounds</li>
+            <li class="usage-item usage-item--do"><span class="usage-item__icon">✓</span> Maintain clear space equal to the height of the "M" around the logo</li>
+            <li class="usage-item usage-item--do"><span class="usage-item__icon">✓</span> Scale the logo proportionally</li>
+            <li class="usage-item usage-item--do"><span class="usage-item__icon">✓</span> Use the shield mark alone as an icon or favicon</li>
+          </ul>
+        </div>
+        <div class="guidelines-col guidelines-col--dont">
+          <h3>❌ Don't</h3>
+          <ul class="usage-list">
+            <li class="usage-item usage-item--dont"><span class="usage-item__icon">✗</span> Don't stretch, distort, or change the logo proportions</li>
+            <li class="usage-item usage-item--dont"><span class="usage-item__icon">✗</span> Don't change the logo colors outside of approved variants</li>
+            <li class="usage-item usage-item--dont"><span class="usage-item__icon">✗</span> Don't place the logo on busy or low-contrast backgrounds</li>
+            <li class="usage-item usage-item--dont"><span class="usage-item__icon">✗</span> Don't add drop shadows, outlines, or effects to the logo</li>
+            <li class="usage-item usage-item--dont"><span class="usage-item__icon">✗</span> Don't use the logo to imply partnership without MFFA approval</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

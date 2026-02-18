@@ -1,0 +1,398 @@
+[
+  {
+    "name": "Amazon",
+    "website": "https://www.amazon.com",
+    "memberSince": 2022,
+    "tier": "Member",
+    "contacts": [
+      { "name": "Gabriel Carvalho", "email": "carvalg@amazon.com" },
+      { "name": "Anna Siegel", "email": "annsiege@amazon.com" },
+      { "name": "Fiorella Alvarez", "email": "fbadilla@amazon.com" },
+      { "name": "Shashank Govalkar", "email": "govalkar@amazon.com" },
+      { "name": "Josh Gerson", "email": "jggerson@amazon.com" },
+      { "name": "Kirti Kurani", "email": "kuranikk@amazon.com" },
+      { "name": "Saining Li", "email": "lsaining@amazon.com" },
+      { "name": "Paul Murphy", "email": "pmmurph@amazon.co.uk" },
+      { "name": "Diego", "email": "sdjuarez@amazon.com" },
+      { "name": "Zack Uhlenhuth", "email": "uhlenhut@amazon.com" },
+      { "name": "Sudheer Tubai", "email": "sudheet@amazon.com" },
+      { "name": "Thom de Best-Allott", "email": "tallott@amazon.com" }
+    ]
+  },
+  {
+    "name": "AudioSalad",
+    "website": "https://www.audiosalad.com",
+    "memberSince": 2022,
+    "tier": "Member",
+    "contacts": [
+      { "name": "Tom Dearkin", "email": "tdeakin@audiosalad.com" },
+      { "name": "Iain Catling", "email": "icatling@audiosalad.com" }
+    ]
+  },
+  {
+    "name": "Believe",
+    "website": "https://www.believe.com",
+    "memberSince": 2022,
+    "tier": "Member",
+    "contacts": [
+      { "name": "Arnaud Delaume", "email": "arnaud.delaume@believe.com" },
+      { "name": "Michael Ceglio", "email": "michael.ceglio@tunecore.com" },
+      { "name": "Nicolas Giliberti", "email": "nicolas.giliberti@believe.com" },
+      { "name": "Sandrine Lalau Keraly", "email": "sandrine.lalau-keraly@believe.com" }
+    ]
+  },
+  {
+    "name": "CD Baby",
+    "website": "https://www.cdbaby.com",
+    "memberSince": 2022,
+    "tier": "Member",
+    "contacts": [
+      { "name": "Christopher Cericola", "email": "ccericola@cdbaby.com" },
+      { "name": "Kevin Spafford", "email": "kevins@cdbaby.com" },
+      { "name": "Nicholas Salomone", "email": "nicholas@cdbaby.com" },
+      { "name": "Diederik d'Engelbronner", "email": "ddengelbronner@downtownmusic.com" },
+      { "name": "Dave O'Hare", "email": "davido@cdbaby.com" }
+    ]
+  },
+  {
+    "name": "Ditto",
+    "website": "https://www.dittomusic.com",
+    "memberSince": 2022,
+    "tier": "Member",
+    "contacts": [
+      { "name": "Shaun Little", "email": "shaun@dittomusic.com" },
+      { "name": "Adele Ford", "email": "adele@dittomusic.com" },
+      { "name": "Chris Mooney", "email": "mooney@dittomusic.com" }
+    ]
+  },
+  {
+    "name": "DistroKid",
+    "website": "https://www.distrokid.com",
+    "memberSince": 2022,
+    "tier": "Member",
+    "contacts": [
+      { "name": "Brett Chance", "email": "brett@distrokid.com" },
+      { "name": "Hazel Martin", "email": "hazel@distrokid.com" },
+      { "name": "Phil Bauer", "email": "pb@distrokid.com" },
+      { "name": "Emmanuel Peguero", "email": "emmanuel@distrokid.com" },
+      { "name": "", "email": "jamie@distrokid.com" }
+    ]
+  },
+  {
+    "name": "Downtown",
+    "website": "https://www.downtownmusic.com",
+    "memberSince": 2022,
+    "tier": "Member",
+    "contacts": [
+      { "name": "Lindsey Uhl", "email": "luhl@downtownmusic.com" },
+      { "name": "Ben Patterson", "email": "benp@downtownmusic.com" }
+    ]
+  },
+  {
+    "name": "Empire",
+    "website": "https://www.empi.re",
+    "memberSince": 2022,
+    "tier": "Member",
+    "contacts": [
+      { "name": "Carly Sininsky", "email": "carly@empi.re" },
+      { "name": "Nicholas Alvarez", "email": "Nick@empi.re" },
+      { "name": "Justin Johnson", "email": "jjohnson@empi.re" },
+      { "name": "Elliott Peters", "email": "elliott@empi.re" },
+      { "name": "Kush Arora", "email": "kush@empi.re" },
+      { "name": "Shadi Kaileh", "email": "shadi@empi.re" },
+      { "name": "Stephen White", "email": "stephen@empi.re" }
+    ]
+  },
+  {
+    "name": "Faro Latino",
+    "website": "https://www.farolatino.com",
+    "memberSince": 2022,
+    "tier": "Member",
+    "contacts": [
+      { "name": "Diego Attwell", "email": "diego.attwell@farolatino.com" },
+      { "name": "Nicolas Vanecek", "email": "nicolas.vanecek@farolatino.com" },
+      { "name": "Guillermina Perrino", "email": "guillermina.perrino@farolatino.com" },
+      { "name": "Javier Fainzaig", "email": "javier@farolatino.com" }
+    ]
+  },
+  {
+    "name": "FUGA",
+    "website": "https://www.fuga.com",
+    "memberSince": 2022,
+    "tier": "Member",
+    "contacts": [
+      { "name": "Darren Owen", "email": "darren.owen@fuga.com" },
+      { "name": "Ethan Gater", "email": "ethan.gater@fuga.com" },
+      { "name": "Guilherme Marquez", "email": "guilherme.marques@fuga.com" },
+      { "name": "Samuel Owen", "email": "samuel.owen@fuga.com" }
+    ]
+  },
+  {
+    "name": "Identity",
+    "website": "https://www.identitymusic.com",
+    "memberSince": 2022,
+    "tier": "Member",
+    "contacts": [
+      { "name": "Alex Knight", "email": "alex.knight@identitymusic.com" },
+      { "name": "Daniel Warren", "email": "daniel.warren@identitymusic.com" }
+    ]
+  },
+  {
+    "name": "LANDR",
+    "website": "https://www.landr.com",
+    "memberSince": 2022,
+    "tier": "Member",
+    "contacts": [
+      { "name": "David Martinez", "email": "dmartinez@landr.com" },
+      { "name": "Luke Wilson", "email": "lwilson@landr.com" },
+      { "name": "Cynthia Bizon", "email": "cbizon@landr.com" },
+      { "name": "Jerome Cadieux", "email": "jcadieux@landr.com" },
+      { "name": "Karine Vincent", "email": "kvincent@landr.com" }
+    ]
+  },
+  {
+    "name": "Limbo",
+    "website": "https://www.limbomusic.com",
+    "memberSince": 2022,
+    "tier": "Member",
+    "contacts": [
+      { "name": "Patricio Feely", "email": "patricio@limbomusic.com" },
+      { "name": "Fer Isella", "email": "fer@limbomusic.com" }
+    ]
+  },
+  {
+    "name": "Merlin",
+    "website": "https://www.merlinnetwork.org",
+    "memberSince": 2022,
+    "tier": "Member",
+    "contacts": [
+      { "name": "Jeremy Sirota", "email": "jeremy@merlinnetwork.org" },
+      { "name": "Charlie Lexton", "email": "charlie@merlinnetwork.org" },
+      { "name": "Jim Mahoney", "email": "jim@merlinnetwork.org" },
+      { "name": "Bela Zecker", "email": "bela@merlinnetwork.org" },
+      { "name": "Rosie Reeves", "email": "rosie@merlinnetwork.org" },
+      { "name": "Sarah McNabb", "email": "sarahm@merlinnetwork.org" }
+    ]
+  },
+  {
+    "name": "Meta",
+    "website": "https://www.meta.com",
+    "memberSince": 2022,
+    "tier": "Member",
+    "contacts": [
+      { "name": "", "email": "adivalenzuela@meta.com" },
+      { "name": "Nick Wright", "email": "nikw@meta.com" },
+      { "name": "Daniel Himmelsbach", "email": "dhimmelsbach@meta.com" }
+    ]
+  },
+  {
+    "name": "The MLC",
+    "website": "https://www.themlc.com",
+    "memberSince": 2022,
+    "tier": "Member",
+    "contacts": [
+      { "name": "Rick Marshall", "email": "rick.marshall@themlc.com" },
+      { "name": "Ellen Truley", "email": "ellen.truley@themlc.com" }
+    ]
+  },
+  {
+    "name": "Music Biz",
+    "website": "https://www.musicbiz.org",
+    "memberSince": 2022,
+    "tier": "Member",
+    "contacts": [
+      { "name": "Portia Sabin", "email": "portia@musicbiz.org" }
+    ]
+  },
+  {
+    "name": "NueMeta",
+    "website": "https://www.nuemeta.com",
+    "memberSince": 2022,
+    "tier": "Member",
+    "contacts": [
+      { "name": "Nick Sincaglia", "email": "nsincaglia@nuemeta.com" }
+    ]
+  },
+  {
+    "name": "OneRPM",
+    "website": "https://www.onerpm.com",
+    "memberSince": 2022,
+    "tier": "Member",
+    "contacts": [
+      { "name": "Andre Agra", "email": "andre@onerpm.com" },
+      { "name": "", "email": "emax@onerpm.com" },
+      { "name": "Ivan Paiva", "email": "ivan@onerpm.com" }
+    ]
+  },
+  {
+    "name": "Qobuz",
+    "website": "https://www.qobuz.com",
+    "memberSince": 2022,
+    "tier": "Member",
+    "contacts": [
+      { "name": "Dan Mackta", "email": "dan.mackta@qobuz.com" }
+    ]
+  },
+  {
+    "name": "RandomSounds",
+    "website": "https://www.sounds.co",
+    "memberSince": 2022,
+    "tier": "Member",
+    "contacts": [
+      { "name": "Mark Meyer", "email": "mark@sounds.co" },
+      { "name": "German Lesme", "email": "german@sounds.co" },
+      { "name": "Loredana Cacciotti", "email": "loredana@futureplaymusic.com" },
+      { "name": "Oscar Sanchez", "email": "os@sounds.co" }
+    ]
+  },
+  {
+    "name": "Revelator",
+    "website": "https://www.revelator.com",
+    "memberSince": 2022,
+    "tier": "Member",
+    "contacts": [
+      { "name": "Yoktan Haddad", "email": "yoktan@revelator.com" },
+      { "name": "Naomi Kaas", "email": "naomi@revelator.com" },
+      { "name": "Bruno Guez", "email": "bruno@revelator.com" }
+    ]
+  },
+  {
+    "name": "Roc Nation",
+    "website": "https://www.rocnation.com",
+    "memberSince": 2022,
+    "tier": "Member",
+    "contacts": [
+      { "name": "Tai Morita", "email": "tmorita@rocnation.com" }
+    ]
+  },
+  {
+    "name": "Sentric",
+    "website": "https://www.sentricmusic.com",
+    "memberSince": 2022,
+    "tier": "Member",
+    "contacts": [
+      { "name": "Harrison Wheeler", "email": "harrison.wheeler@believe.com" },
+      { "name": "Will Harding", "email": "william.harding@believe.com" },
+      { "name": "Loren McShane", "email": "loren.mcshane@believe.com" },
+      { "name": "Phil Rose", "email": "phil.rose@believe.com" }
+    ]
+  },
+  {
+    "name": "SOCAN",
+    "website": "https://www.socan.com",
+    "memberSince": 2022,
+    "tier": "Member",
+    "contacts": [
+      { "name": "Kristine Villaluna", "email": "Kristine.Villaluna@socan.com" },
+      { "name": "Christopher Mckenzie", "email": "Christopher.Mckenzie@socan.com" },
+      { "name": "Fraser Turnbull", "email": "Fraser.Turnbull@socan.com" },
+      { "name": "Hilary Evans", "email": "Hilary.Evans@socan.com" },
+      { "name": "Leslie Chan", "email": "leslie.chan@socan.com" }
+    ]
+  },
+  {
+    "name": "SonoSuite",
+    "website": "https://www.sonosuite.com",
+    "memberSince": 2022,
+    "tier": "Member",
+    "contacts": [
+      { "name": "Jelmer Schutte", "email": "jelmer.schutte@sonosuite.com" }
+    ]
+  },
+  {
+    "name": "Songtrust",
+    "website": "https://www.songtrust.com",
+    "memberSince": 2022,
+    "tier": "Member",
+    "contacts": [
+      { "name": "Kyle Thiede", "email": "kyle@downtownmusic.com" },
+      { "name": "Bea Koramblyum", "email": "bea@downtownmusic.com" },
+      { "name": "Gregory Kowal", "email": "greg@downtownmusic.com" },
+      { "name": "Caitlin Stubner", "email": "cstubner@songtrust.com" }
+    ]
+  },
+  {
+    "name": "SoundCloud",
+    "website": "https://www.soundcloud.com",
+    "memberSince": 2022,
+    "tier": "Member",
+    "contacts": [
+      { "name": "Jessica Von Hertsenberg", "email": "jessica.vonhertsenberg@soundcloud.com" },
+      { "name": "John Atzberger", "email": "john.atzberger@soundcloud.com" },
+      { "name": "Sulabh Deshmukh", "email": "sulabh.deshmukh@soundcloud.com" },
+      { "name": "Oliver Kissick Jones", "email": "oliver.kissick-jones@soundcloud.com" },
+      { "name": "Greg Palmer", "email": "greg.palmer@soundcloud.com" },
+      { "name": "Cori Bitman", "email": "cori.bitman@soundcloud.com" },
+      { "name": "Dan Shumate", "email": "daniel.shumate@soundcloud.com" },
+      { "name": "Ama Walton", "email": "ama.walton@soundcloud.com" }
+    ]
+  },
+  {
+    "name": "Spotify",
+    "website": "https://www.spotify.com",
+    "memberSince": 2022,
+    "tier": "Member",
+    "contacts": [
+      { "name": "Ashleigh Hunt", "email": "ashleighh@spotify.com" },
+      { "name": "Sam Duboff", "email": "samueld@spotify.com" },
+      { "name": "", "email": "jamesf@spotify.com" },
+      { "name": "", "email": "matthew@spotify.com" },
+      { "name": "", "email": "simonw@spotify.com" },
+      { "name": "Bryan Johnson", "email": "bryanj@spotify.com" },
+      { "name": "Tyler Langan", "email": "tyler@spotify.com" }
+    ]
+  },
+  {
+    "name": "Symphonic",
+    "website": "https://www.symphonic.com",
+    "memberSince": 2022,
+    "tier": "Member",
+    "contacts": [
+      { "name": "Jorge Brea", "email": "jorge@symphonic.com" },
+      { "name": "Patra Sinner", "email": "patra@symdistro.com" }
+    ]
+  },
+  {
+    "name": "Too Lost",
+    "website": "https://www.toolostrecords.com",
+    "memberSince": 2022,
+    "tier": "Member",
+    "contacts": [
+      { "name": "Gregory Hirschhorn", "email": "gregory@toolostrecords.com" },
+      { "name": "Lexi Cline", "email": "lexi.cline@toolostrecords.com" },
+      { "name": "Afina Thiam", "email": "afina.thiam@toolostrecords.com" },
+      { "name": "Jennifer Ferrer", "email": "jennifer.ferrer@toolostrecords.com" }
+    ]
+  },
+  {
+    "name": "TuneCore",
+    "website": "https://www.tunecore.com",
+    "memberSince": 2022,
+    "tier": "Member",
+    "contacts": [
+      { "name": "Corey Powell", "email": "corey.powell@tunecore.com" },
+      { "name": "Erica Quinn", "email": "erica.quinn@tunecore.com" },
+      { "name": "Luxi Huang", "email": "luxi.huang@tunecore.com" }
+    ]
+  },
+  {
+    "name": "UnitedMasters",
+    "website": "https://www.unitedmasters.com",
+    "memberSince": 2022,
+    "tier": "Member",
+    "contacts": [
+      { "name": "Andrew Migdail", "email": "andrew.migdail@unitedmasters.com" },
+      { "name": "Brian Doyle", "email": "brian.doyle@unitedmasters.com" },
+      { "name": "Tori Leche", "email": "tori.leche@unitedmasters.com" }
+    ]
+  },
+  {
+    "name": "Vydia",
+    "website": "https://www.vydia.com",
+    "memberSince": 2022,
+    "tier": "Member",
+    "contacts": [
+      { "name": "Matthew Skiba", "email": "matthew.skiba@vydia.com" },
+      { "name": "Stephen Dworkin", "email": "stephen.dworkin@vydia.com" }
+    ]
+  }

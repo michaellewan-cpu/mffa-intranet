@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Education & Training",
+    "resources": [
+      {
+        "title": "MFFA Member Onboarding Guide",
+        "description": "Overview of MFFA structure, working groups, member responsibilities, and how to engage with the alliance.",
+        "url": "#",
+        "fileType": "pdf",
+        "dateAdded": "2024-01-01"
+      },
+      {
+        "title": "Introduction to Streaming Fraud",
+        "description": "Foundational briefing on common streaming fraud schemes, how they work, and their impact on the music industry.",
+        "url": "#",
+        "fileType": "pdf",
+        "dateAdded": "2024-01-01"
+      },
+      {
+        "title": "Distributor Fraud: Recognition & Response",
+        "description": "Training materials on identifying and responding to fraudulent use of distribution platforms.",
+        "url": "#",
+        "fileType": "pdf",
+        "dateAdded": "2024-01-01"
+      }
+    ]
+  },
+  {
+    "name": "Legal Materials",
+    "resources": [
+      {
+        "title": "MFFA Member Agreement Template",
+        "description": "Standard membership agreement template for new MFFA members. Requires legal review before use.",
+        "url": "#",
+        "fileType": "docx",
+        "dateAdded": "2024-01-01"
+      },
+      {
+        "title": "Data Sharing Agreement Template",
+        "description": "Template for inter-member data sharing agreements covering fraud intelligence and incident reporting.",
+        "url": "#",
+        "fileType": "docx",
+        "dateAdded": "2024-01-01"
+      },
+      {
+        "title": "Incident Report Template",
+        "description": "Standardized form for reporting suspected fraud incidents to the relevant MFFA task force.",
+        "url": "#",
+        "fileType": "docx",
+        "dateAdded": "2024-01-01"
+      }
+    ]
+  },
+  {
+    "name": "Governance Documents",
+    "resources": [
+      {
+        "title": "MFFA Bylaws",
+        "description": "The governing bylaws of the Music Fights Fraud Alliance, including membership, voting, and operational procedures.",
+        "url": "#",
+        "fileType": "pdf",
+        "dateAdded": "2024-01-01"
+      },
+      {
+        "title": "MFFA Code of Conduct",
+        "description": "Expected standards of conduct for all MFFA members and representatives in alliance activities.",
+        "url": "#",
+        "fileType": "pdf",
+        "dateAdded": "2024-01-01"
+      }
+    ]
+  },
+  {
+    "name": "Meeting Materials",
+    "resources": [
+      {
+        "title": "2024 Annual Meeting — Agenda & Slides",
+        "description": "Agenda, presentation slides, and summary from the MFFA 2024 Annual Member Meeting.",
+        "url": "#",
+        "fileType": "pdf",
+        "dateAdded": "2024-01-01"
+      },
+      {
+        "title": "2024 Annual Meeting — Minutes",
+        "description": "Official minutes from the 2024 Annual Member Meeting.",
+        "url": "#",
+        "fileType": "pdf",
+        "dateAdded": "2024-01-01"
+      }
+    ]
+  }
+]

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shared Resources — MFFA Intranet</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="assets/logo-mark.png">
+</head>
+<body>
+
+  <!-- ===== SIDEBAR ===== -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar__brand">
+      <img src="assets/logo-white.png" alt="Music Fights Fraud Alliance" class="sidebar__logo">
+      <span class="sidebar__tagline">Member Intranet</span>
+    </div>
+    <nav class="sidebar__nav" aria-label="Main navigation">
+      <span class="nav-section-label">Navigation</span>
+      <a href="index.html" class="nav-link"><span class="nav-icon">⌂</span> Home</a>
+      <a href="members.html" class="nav-link"><span class="nav-icon">👥</span> Member Directory</a>
+      <a href="vendors.html" class="nav-link"><span class="nav-icon">🤝</span> Vendor Directory</a>
+      <span class="nav-section-label">Resources</span>
+      <a href="brand.html" class="nav-link"><span class="nav-icon">🎨</span> Brand Assets</a>
+      <a href="governance.html" class="nav-link"><span class="nav-icon">📋</span> Governance</a>
+      <a href="taskforces.html" class="nav-link"><span class="nav-icon">⚡</span> Task Forces</a>
+      <a href="resources.html" class="nav-link"><span class="nav-icon">📚</span> Shared Resources</a>
+    </nav>
+    <div class="sidebar__footer">
+      Music Fights Fraud Alliance<br>
+      © <span id="sidebar-year"></span> MFFA. All rights reserved.
+    </div>
+  </aside>
+
+  <!-- ===== TOPBAR (mobile) ===== -->
+  <header class="topbar">
+    <button class="topbar__hamburger" id="menu-toggle" aria-label="Open navigation menu">
+      <span></span><span></span><span></span>
+    </button>
+    <img src="assets/logo-white.png" alt="MFFA" class="topbar__logo">
+    <span class="topbar__title">Shared Resources</span>
+  </header>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main class="main-content">
+
+    <div class="page-header">
+      <div class="page-header__accent"></div>
+      <h1>Shared Resources</h1>
+      <p>Education materials, legal templates, governance documents, and other resources for MFFA members. Click any item to open it.</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="toolbar__left">
+        <div class="search-wrap">
+          <span class="search-wrap__icon">🔍</span>
+          <input
+            type="search"
+            id="resource-search"
+            class="search-input"
+            placeholder="Search resources…"
+            aria-label="Search resources"
+          >
+        </div>
+      </div>
+    </div>
+
+    <div id="resources-container">
+      <div class="empty-state">
+        <span class="empty-state__icon">⏳</span>
+        Loading resources…
+      </div>
+    </div>
+
+  </main>
+
+  <script src="js/main.js"></script>
+  <script src="js/resources.js"></script>
+</body>
+</html>
